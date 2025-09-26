@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #0a0a0a;
+    color: #fff;
+}
+
+.hero {
+    height: 100vh;
+    background: url("geforce-rtx-5090-key-visual-768x432.jpg") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    color: #00ff88;
+    margin-bottom: 20px;
+    animation: fadeDown 1s ease forwards;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    color: #ddd;
+    margin-bottom: 30px;
+    animation: fadeUp 1.2s ease forwards;
+}
+
+.botoes {       
+    gap: 15px;
+    justify-content: center;
+}
+
+
+.Saibamais, .Compraragora {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.Saibamais {
+    background: #00ff88;
+    color: #000;
+}
+.Saibamais:hover {
+    background: #00cc66;
+    box-shadow: 0 0 25px #00ff88;
+}
+
+.Compraragora {
+    background: #ff0055;
+    color: #fff;
+}
+.Compraragora:hover {
+    background: #cc0044;
+    box-shadow: 0 0 25px #ff0055;
+}
+
+.produto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 100px 10%;
+    gap: 50px;
+}
+
+.descriçao h2 {
+    font-size: 2.5rem;
+    color: #00ff88;
+    margin-bottom: 20px;
+}
+
+.descriçao p {
+    font-size: 1.2rem;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.preços {
+    display: inline-block;
+    padding: 20px 30px;
+    border: 2px solid #00ff88;
+    border-radius: 12px;
+    background: rgba(0, 255, 136, 0.08);
+    text-align: center;
+}
+.preços {
+    font-size: 1rem;
+    color: #aaa;
+}
+.preços{
+    display: block;
+    font-size: 1.8rem;
+    margin-top: 10px;
+    color: #00ff88;
+}
+
+.imgproduto img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 0 40px rgba(0, 255, 136, 0.25);
+}
+.imgproduto img:hover {
+    transform: scale(1.05);
+}
+
+.rodape {
+    background: #111;
+    padding: 60px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    text-align: left;
+}
+
+.rodape h3 {
+    color: #00ff88;
+    margin-bottom: 10px;
+}
+
+.rodape p {
+    color: #aaa;
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+@media (max-width: 900px) {
+    .produto {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .rodape {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
